@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr9g-calibrated-transfer-2026-12-01": {
+   "seal_label": "OMEGA-000001611",
+   "seal_number": 1611,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "2230776d04c43d0a5e1340d981887b85a3a84f593aae5e9fbf17702c0b586a14",
+   "verifier": "verify_ksr9g_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_7188bb3cfb9c409980d556ac",
+   "sealed_at": "2026-12-01T22:03:20Z",
+   "bundle": "https://clawx.click/evidence/ksr9g-calibrated-transfer-2026-12-01/"
+  }
+ }
+}

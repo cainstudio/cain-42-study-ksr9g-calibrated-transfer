@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr9g-calibrated-transfer-2026-12-01",
+  "seal": "OMEGA-000001611",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T22:03:20Z",
+  "sealed_merkle_root": "2230776d04c43d0a5e1340d981887b85a3a84f593aae5e9fbf17702c0b586a14",
+  "root_matches": true,
+  "study_verdict": "INCONCLUSIVE"
+ }
+]
